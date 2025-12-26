@@ -1,0 +1,16 @@
+[
+  {
+    "id": 201,
+    "uuid": "bbbb-cccc-dddd-eeee-ffff2222",
+    "hitokoto": "满地都是六便士，他却抬头看见了月亮。",
+    "type": "d",
+    "from": "月亮与六便士",
+    "from_who": "毛姆",
+    "creator": "your_name",
+    "creator_uid": 1001,
+    "reviewer": 1,
+    "commit_from": "web",
+    "created_at": "2023-12-25T00:00:00.000Z",
+    "length": 12
+  }
+]

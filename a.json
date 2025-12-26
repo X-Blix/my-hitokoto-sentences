@@ -1,0 +1,16 @@
+[
+  {
+    "id": 101,
+    "uuid": "aaaa-bbbb-cccc-dddd-eeee1111",
+    "hitokoto": "我相信，就算是神，也杀给你看！",
+    "type": "a",
+    "from": "Fate/Zero",
+    "from_who": "卫宫切嗣",
+    "creator": "your_name",
+    "creator_uid": 1001,
+    "reviewer": 1,
+    "commit_from": "web",
+    "created_at": "2023-12-25T00:00:00.000Z",
+    "length": 10
+  }
+]
